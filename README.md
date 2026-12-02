@@ -13,6 +13,9 @@ A curated collection of research on controlling text-to-image diffusion models w
 
 Our survey, [Controllable Generation with Text-to-Image Diffusion Models: A Survey](https://arxiv.org/abs/2403.04279), is published in [IEEE TPAMI, volume 48, issue 4, pages 4771–4791, April 2026](https://doi.org/10.1109/TPAMI.2025.3646548).
 
+> [!NOTE]
+> An AI agent, currently powered by **GPT-6.2-Astra**, automatically searches for relevant papers and updates this collection according to curation guidelines we developed.
+
 <p align="center">
   <img src="assets/count.png" alt="Deduplicated papers by first arXiv submission year or publication year" width="100%" />
 </p>

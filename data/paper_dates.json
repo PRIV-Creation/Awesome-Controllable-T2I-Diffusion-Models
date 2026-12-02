@@ -7568,5 +7568,10 @@
     "date": "2026-09-01",
     "basis": "first-arxiv-submission",
     "source": "https://arxiv.org/abs/2609.00968"
+  },
+  "arxiv:2611.31184": {
+    "date": "2026-11-23",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2611.31184"
   }
 }

@@ -1,14 +1,14 @@
 {
-  "as_of": "2026-11-23",
-  "unique_papers": 1492,
-  "category_entries": 1511,
+  "as_of": "2026-12-03",
+  "unique_papers": 1493,
+  "category_entries": 1512,
   "cross_listed_entries": 19,
   "by_year": {
     "2022": 13,
     "2023": 146,
     "2024": 306,
     "2025": 474,
-    "2026": 553
+    "2026": 554
   },
   "by_category": {
     "Advanced Text-Conditioned Generation": 172,
@@ -19,7 +19,7 @@
     "Distribution-Driven Generation": 34,
     "Guidance Composition": 23,
     "Image-Driven Generation": 98,
-    "In-Context Generation": 31,
+    "In-Context Generation": 32,
     "Interaction-Driven Generation": 21,
     "Joint Training": 44,
     "Person-Driven Generation": 113,
@@ -34,8 +34,8 @@
     "Weight Fusion": 23
   },
   "date_basis": {
-    "first-arxiv-submission": 1378,
+    "first-arxiv-submission": 1379,
     "venue-year-without-arxiv": 114
   },
-  "readme_sha256": "cbe2607e72714aa61f927df28b2f22a549a766e3430ef8013c8bb6f627326e66"
+  "readme_sha256": "f876b70b6514c3d27a855dae7493eb9837dc40dd78f41140f107b868d5736445"
 }

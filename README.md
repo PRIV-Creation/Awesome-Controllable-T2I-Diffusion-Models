@@ -4322,6 +4322,10 @@ arXiv 2022. [[Paper](https://arxiv.org/abs/2212.05032)]
 <a id="in-context-generation"></a>
 
 ### 🧁In-Context Generation
+**On-Policy Codec Distillation for Efficient All-in-One Video Generation.**<br>
+*Boyang Wang, Kevin Blackburn-Matzen, Oindrila Saha, Matheus Gadelha, Zezhou Cheng.*<br>
+arXiv 2026. [[Paper](https://arxiv.org/abs/2611.31184)] [[Code](https://github.com/Kiteretsu77/CodecOPSD)] [[Project](https://kiteretsu77.github.io/CodecOPSD_website/)]
+
 **REDiff-AD: No Training and No Target Masks for Industrial Anomaly Image Generation via Diversity-Driven In-Context MMDiT.**<br>
 *Chih-Yu Tsai, Chih-Heng Chang, Jian-Jiun Ding.*<br>
 WACV 2027 (accepted). [[Paper](https://arxiv.org/abs/2611.10875)] [[Code](https://github.com/tsaiyu0816/REDiff-AD)]

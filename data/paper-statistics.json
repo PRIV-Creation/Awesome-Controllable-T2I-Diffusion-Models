@@ -1,41 +1,42 @@
 {
   "as_of": "2026-12-03",
-  "unique_papers": 1493,
-  "category_entries": 1512,
+  "unique_papers": 1587,
+  "category_entries": 1606,
   "cross_listed_entries": 19,
   "by_year": {
     "2022": 13,
     "2023": 146,
-    "2024": 306,
-    "2025": 474,
-    "2026": 554
+    "2024": 307,
+    "2025": 482,
+    "2026": 639
   },
   "by_category": {
-    "Advanced Text-Conditioned Generation": 172,
-    "Analysis and Evaluation": 116,
-    "Attention-based Integration": 17,
-    "Brain-Guided Generation": 33,
+    "Advanced Text-Conditioned Generation": 189,
+    "Analysis and Evaluation": 137,
+    "Attention-based Integration": 18,
+    "Brain-Guided Generation": 34,
     "Continual Learning": 16,
-    "Distribution-Driven Generation": 34,
-    "Guidance Composition": 23,
-    "Image-Driven Generation": 98,
+    "Distribution-Driven Generation": 36,
+    "Guidance Composition": 26,
+    "Image-Driven Generation": 119,
     "In-Context Generation": 32,
     "Interaction-Driven Generation": 21,
-    "Joint Training": 44,
-    "Person-Driven Generation": 113,
+    "Joint Training": 45,
+    "Person-Driven Generation": 116,
     "Preference-Driven Generation": 13,
     "Sound-Guided Generation": 7,
-    "Spatial Control": 262,
-    "Style-Driven Generation": 124,
-    "Subject-Driven Generation": 209,
-    "Text Rendering": 67,
-    "Universal Condition-Guided Score Estimation": 29,
+    "Spatial Control": 272,
+    "Style-Driven Generation": 128,
+    "Subject-Driven Generation": 212,
+    "Text Rendering": 71,
+    "Universal Condition-Guided Score Estimation": 30,
     "Universal Conditional Score Prediction": 59,
-    "Weight Fusion": 23
+    "Weight Fusion": 25
   },
   "date_basis": {
-    "first-arxiv-submission": 1379,
+    "first-arxiv-submission": 1468,
+    "public-acceptance-record": 5,
     "venue-year-without-arxiv": 114
   },
-  "readme_sha256": "aeca8bba55078eb0b61c147b4790ca46bf68331e405047d370e1d95a7fa76d27"
+  "readme_sha256": "326063aefaeed26ba652bf3a211bb80a6ef3be7776525b8e39396b6a0c387e42"
 }

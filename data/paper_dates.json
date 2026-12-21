@@ -144,11 +144,6 @@
     "basis": "venue-year-without-arxiv",
     "source": "https://eccv.ecva.net/virtual/2026/poster/5173"
   },
-  "title:towardsemanticallyconsistenttuningfreecustomizationforrectifiedflowtransformers": {
-    "date": "2026",
-    "basis": "venue-year-without-arxiv",
-    "source": "https://neurips.cc/virtual/2026/poster/152751"
-  },
   "title:morphsigsubjectdrivenimagegenerationviadecoupledanchoringandfeaturetransport": {
     "date": "2026",
     "basis": "venue-year-without-arxiv",
@@ -8039,9 +8034,939 @@
     "basis": "public-acceptance-record",
     "source": "https://wacv.thecvf.com/virtual/2027/poster/2612"
   },
-  "title:relimvtonmultiviewvirtualtryonviatargetconditionedviewreliability": {
-    "date": "2026-11-19",
-    "basis": "public-acceptance-record",
-    "source": "https://wacv.thecvf.com/virtual/2027/poster/2299"
+  "arxiv:2609.35530": {
+    "date": "2026-09-28",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2609.35530"
+  },
+  "arxiv:2512.02143": {
+    "date": "2025-12-01",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2512.02143"
+  },
+  "arxiv:2606.23835": {
+    "date": "2026-06-22",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2606.23835"
+  },
+  "arxiv:2609.10787": {
+    "date": "2026-09-09",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2609.10787"
+  },
+  "doi:10.1145/3842498": {
+    "date": "2026-11-09",
+    "basis": "publisher-publication-date",
+    "source": "https://doi.org/10.1145/3842498"
+  },
+  "arxiv:2605.02892": {
+    "date": "2026-05-04",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2605.02892"
+  },
+  "arxiv:2612.10368": {
+    "date": "2026-12-07",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.10368"
+  },
+  "arxiv:2602.04300": {
+    "date": "2026-02-04",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2602.04300"
+  },
+  "arxiv:2604.21289": {
+    "date": "2026-04-23",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2604.21289"
+  },
+  "arxiv:2611.35956": {
+    "date": "2026-11-26",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2611.35956"
+  },
+  "arxiv:2612.09539": {
+    "date": "2026-12-06",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.09539"
+  },
+  "arxiv:2612.12476": {
+    "date": "2026-12-08",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.12476"
+  },
+  "arxiv:2612.30379": {
+    "date": "2026-12-18",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.30379"
+  },
+  "arxiv:2611.37237": {
+    "date": "2026-11-27",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2611.37237"
+  },
+  "arxiv:2612.16342": {
+    "date": "2026-12-10",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.16342"
+  },
+  "arxiv:2612.19124": {
+    "date": "2026-12-05",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.19124"
+  },
+  "arxiv:2612.20806": {
+    "date": "2026-12-13",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.20806"
+  },
+  "arxiv:2612.21456": {
+    "date": "2026-12-14",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.21456"
+  },
+  "arxiv:2411.15580": {
+    "date": "2024-11-23",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2411.15580"
+  },
+  "arxiv:2603.16967": {
+    "date": "2026-03-17",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2603.16967"
+  },
+  "arxiv:2604.09386": {
+    "date": "2026-04-10",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2604.09386"
+  },
+  "arxiv:2607.14807": {
+    "date": "2026-07-16",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2607.14807"
+  },
+  "arxiv:2609.02616": {
+    "date": "2026-09-02",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2609.02616"
+  },
+  "arxiv:2610.19882": {
+    "date": "2026-10-14",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2610.19882"
+  },
+  "arxiv:2611.38712": {
+    "date": "2026-11-28",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2611.38712"
+  },
+  "arxiv:2612.02776": {
+    "date": "2026-12-01",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.02776"
+  },
+  "arxiv:2612.03423": {
+    "date": "2026-12-02",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.03423"
+  },
+  "arxiv:2612.03638": {
+    "date": "2026-12-02",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.03638"
+  },
+  "arxiv:2612.08699": {
+    "date": "2026-12-05",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.08699"
+  },
+  "arxiv:2612.08955": {
+    "date": "2026-12-05",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.08955"
+  },
+  "arxiv:2612.10996": {
+    "date": "2026-12-07",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.10996"
+  },
+  "arxiv:2612.11002": {
+    "date": "2026-12-07",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.11002"
+  },
+  "arxiv:2612.11698": {
+    "date": "2026-12-07",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.11698"
+  },
+  "arxiv:2612.12475": {
+    "date": "2026-12-08",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.12475"
+  },
+  "arxiv:2612.14085": {
+    "date": "2026-12-08",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.14085"
+  },
+  "arxiv:2612.14437": {
+    "date": "2026-12-09",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.14437"
+  },
+  "arxiv:2612.14561": {
+    "date": "2026-12-09",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.14561"
+  },
+  "arxiv:2612.14961": {
+    "date": "2026-12-09",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.14961"
+  },
+  "arxiv:2612.16323": {
+    "date": "2026-12-10",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.16323"
+  },
+  "arxiv:2612.16893": {
+    "date": "2026-12-10",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.16893"
+  },
+  "arxiv:2612.17123": {
+    "date": "2026-12-10",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.17123"
+  },
+  "arxiv:2612.17229": {
+    "date": "2026-12-10",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.17229"
+  },
+  "arxiv:2612.18134": {
+    "date": "2026-12-11",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.18134"
+  },
+  "arxiv:2612.18495": {
+    "date": "2026-12-11",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.18495"
+  },
+  "arxiv:2612.19169": {
+    "date": "2026-12-09",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.19169"
+  },
+  "arxiv:2612.19179": {
+    "date": "2026-12-10",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.19179"
+  },
+  "arxiv:2612.20373": {
+    "date": "2026-12-13",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.20373"
+  },
+  "arxiv:2612.30390": {
+    "date": "2026-12-18",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.30390"
+  },
+  "arxiv:2611.33895": {
+    "date": "2026-11-25",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2611.33895"
+  },
+  "arxiv:2612.02142": {
+    "date": "2026-12-01",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.02142"
+  },
+  "arxiv:2612.06302": {
+    "date": "2026-12-03",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.06302"
+  },
+  "arxiv:2612.17983": {
+    "date": "2026-12-11",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.17983"
+  },
+  "arxiv:2612.25664": {
+    "date": "2026-12-16",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.25664"
+  },
+  "arxiv:2612.01075": {
+    "date": "2026-12-01",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.01075"
+  },
+  "arxiv:2604.05180": {
+    "date": "2026-04-06",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2604.05180"
+  },
+  "arxiv:2608.06878": {
+    "date": "2026-08-07",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2608.06878"
+  },
+  "arxiv:2612.05042": {
+    "date": "2026-12-03",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.05042"
+  },
+  "arxiv:2612.05330": {
+    "date": "2026-12-03",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.05330"
+  },
+  "arxiv:2612.05373": {
+    "date": "2026-12-03",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.05373"
+  },
+  "arxiv:2612.06292": {
+    "date": "2026-12-03",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.06292"
+  },
+  "arxiv:2612.06315": {
+    "date": "2026-12-03",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.06315"
+  },
+  "arxiv:2612.06453": {
+    "date": "2026-12-03",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.06453"
+  },
+  "arxiv:2612.10337": {
+    "date": "2026-12-07",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.10337"
+  },
+  "arxiv:2612.10989": {
+    "date": "2026-12-07",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.10989"
+  },
+  "arxiv:2612.21923": {
+    "date": "2026-12-14",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.21923"
+  },
+  "arxiv:2612.24010": {
+    "date": "2026-12-15",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.24010"
+  },
+  "arxiv:2509.18639": {
+    "date": "2025-09-23",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2509.18639"
+  },
+  "arxiv:2511.19982": {
+    "date": "2025-11-25",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2511.19982"
+  },
+  "arxiv:2601.04339": {
+    "date": "2026-01-07",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2601.04339"
+  },
+  "arxiv:2605.19532": {
+    "date": "2026-05-19",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2605.19532"
+  },
+  "arxiv:2605.26013": {
+    "date": "2026-05-25",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2605.26013"
+  },
+  "arxiv:2605.29390": {
+    "date": "2026-05-28",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2605.29390"
+  },
+  "arxiv:2606.02521": {
+    "date": "2026-06-01",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2606.02521"
+  },
+  "arxiv:2606.06828": {
+    "date": "2026-06-05",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2606.06828"
+  },
+  "arxiv:2606.24025": {
+    "date": "2026-06-23",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2606.24025"
+  },
+  "arxiv:2607.18724": {
+    "date": "2026-07-21",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2607.18724"
+  },
+  "arxiv:2607.19725": {
+    "date": "2026-07-22",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2607.19725"
+  },
+  "arxiv:2608.21748": {
+    "date": "2026-08-22",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2608.21748"
+  },
+  "arxiv:2609.29517": {
+    "date": "2026-08-25",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2609.29517"
+  },
+  "arxiv:2609.32340": {
+    "date": "2026-09-26",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2609.32340"
+  },
+  "arxiv:2610.15227": {
+    "date": "2026-10-10",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2610.15227"
+  },
+  "arxiv:2610.22282": {
+    "date": "2026-10-15",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2610.22282"
+  },
+  "arxiv:2611.35512": {
+    "date": "2026-11-26",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2611.35512"
+  },
+  "arxiv:2611.35775": {
+    "date": "2026-11-26",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2611.35775"
+  },
+  "arxiv:2611.38550": {
+    "date": "2026-11-28",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2611.38550"
+  },
+  "arxiv:2611.40610": {
+    "date": "2026-11-30",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2611.40610"
+  },
+  "arxiv:2612.00114": {
+    "date": "2026-11-30",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.00114"
+  },
+  "arxiv:2612.01483": {
+    "date": "2026-12-01",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.01483"
+  },
+  "arxiv:2612.03558": {
+    "date": "2026-12-02",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.03558"
+  },
+  "arxiv:2612.03760": {
+    "date": "2026-12-02",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.03760"
+  },
+  "arxiv:2612.03900": {
+    "date": "2026-12-02",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.03900"
+  },
+  "arxiv:2612.05170": {
+    "date": "2026-12-03",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.05170"
+  },
+  "arxiv:2612.05897": {
+    "date": "2026-12-03",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.05897"
+  },
+  "arxiv:2612.06875": {
+    "date": "2026-12-04",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.06875"
+  },
+  "arxiv:2612.06998": {
+    "date": "2026-12-04",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.06998"
+  },
+  "arxiv:2612.09015": {
+    "date": "2026-12-05",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.09015"
+  },
+  "arxiv:2612.11205": {
+    "date": "2026-12-07",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.11205"
+  },
+  "arxiv:2612.11251": {
+    "date": "2026-12-07",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.11251"
+  },
+  "arxiv:2612.11922": {
+    "date": "2026-12-07",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.11922"
+  },
+  "arxiv:2612.14925": {
+    "date": "2026-12-09",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.14925"
+  },
+  "arxiv:2612.16496": {
+    "date": "2026-12-10",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.16496"
+  },
+  "arxiv:2612.16783": {
+    "date": "2026-12-10",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.16783"
+  },
+  "arxiv:2612.17346": {
+    "date": "2026-12-10",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.17346"
+  },
+  "arxiv:2612.19828": {
+    "date": "2026-12-12",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.19828"
+  },
+  "arxiv:2612.22461": {
+    "date": "2026-12-14",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.22461"
+  },
+  "arxiv:2612.23069": {
+    "date": "2026-12-12",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.23069"
+  },
+  "arxiv:2612.24045": {
+    "date": "2026-12-15",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.24045"
+  },
+  "arxiv:2612.24868": {
+    "date": "2026-12-15",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.24868"
+  },
+  "arxiv:2612.26994": {
+    "date": "2026-12-16",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.26994"
+  },
+  "arxiv:2612.30285": {
+    "date": "2026-12-18",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.30285"
+  },
+  "arxiv:2612.14528": {
+    "date": "2026-12-09",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.14528"
+  },
+  "arxiv:2612.23617": {
+    "date": "2026-12-15",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.23617"
+  },
+  "arxiv:2611.33309": {
+    "date": "2026-11-24",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2611.33309"
+  },
+  "arxiv:2612.05150": {
+    "date": "2026-12-03",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.05150"
+  },
+  "arxiv:2612.16287": {
+    "date": "2026-12-10",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.16287"
+  },
+  "arxiv:2612.27718": {
+    "date": "2026-12-17",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.27718"
+  },
+  "arxiv:2612.30935": {
+    "date": "2026-12-18",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.30935"
+  },
+  "arxiv:2612.05535": {
+    "date": "2026-12-03",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.05535"
+  },
+  "arxiv:2612.21156": {
+    "date": "2026-12-13",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.21156"
+  },
+  "arxiv:2612.24234": {
+    "date": "2026-12-15",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.24234"
+  },
+  "arxiv:2612.26518": {
+    "date": "2026-12-16",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.26518"
+  },
+  "arxiv:2508.16863": {
+    "date": "2025-08-23",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2508.16863"
+  },
+  "arxiv:2612.04654": {
+    "date": "2026-12-02",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.04654"
+  },
+  "arxiv:2612.10761": {
+    "date": "2026-12-07",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.10761"
+  },
+  "arxiv:2606.18906": {
+    "date": "2026-06-17",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2606.18906"
+  },
+  "arxiv:2612.21383": {
+    "date": "2026-12-14",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.21383"
+  },
+  "arxiv:2605.07078": {
+    "date": "2026-05-08",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2605.07078"
+  },
+  "arxiv:2612.14843": {
+    "date": "2026-12-09",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.14843"
+  },
+  "arxiv:2612.20884": {
+    "date": "2026-12-13",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.20884"
+  },
+  "arxiv:2503.20644": {
+    "date": "2025-03-26",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2503.20644"
+  },
+  "arxiv:2603.10702": {
+    "date": "2026-03-11",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2603.10702"
+  },
+  "arxiv:2604.00007": {
+    "date": "2026-03-09",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2604.00007"
+  },
+  "arxiv:2606.20971": {
+    "date": "2026-06-18",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2606.20971"
+  },
+  "arxiv:2610.25533": {
+    "date": "2026-10-18",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2610.25533"
+  },
+  "arxiv:2612.01618": {
+    "date": "2026-12-01",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.01618"
+  },
+  "arxiv:2612.05807": {
+    "date": "2026-12-03",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.05807"
+  },
+  "arxiv:2612.06439": {
+    "date": "2026-12-03",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.06439"
+  },
+  "arxiv:2612.06732": {
+    "date": "2026-12-04",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.06732"
+  },
+  "arxiv:2612.08204": {
+    "date": "2026-12-04",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.08204"
+  },
+  "arxiv:2612.09674": {
+    "date": "2026-12-06",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.09674"
+  },
+  "arxiv:2612.12225": {
+    "date": "2026-12-08",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.12225"
+  },
+  "arxiv:2612.12872": {
+    "date": "2026-12-08",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.12872"
+  },
+  "arxiv:2612.18943": {
+    "date": "2026-12-11",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.18943"
+  },
+  "arxiv:2612.19949": {
+    "date": "2026-12-12",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.19949"
+  },
+  "arxiv:2612.26249": {
+    "date": "2026-12-16",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.26249"
+  },
+  "arxiv:2612.26844": {
+    "date": "2026-12-16",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.26844"
+  },
+  "arxiv:2612.30448": {
+    "date": "2026-12-18",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.30448"
+  },
+  "arxiv:2511.19917": {
+    "date": "2025-11-25",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2511.19917"
+  },
+  "arxiv:2605.08254": {
+    "date": "2026-05-07",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2605.08254"
+  },
+  "arxiv:2609.21251": {
+    "date": "2026-09-18",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2609.21251"
+  },
+  "arxiv:2610.04538": {
+    "date": "2026-10-03",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2610.04538"
+  },
+  "arxiv:2612.01677": {
+    "date": "2026-12-01",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.01677"
+  },
+  "arxiv:2612.09505": {
+    "date": "2026-12-06",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.09505"
+  },
+  "arxiv:2612.09738": {
+    "date": "2026-12-06",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.09738"
+  },
+  "arxiv:2612.14244": {
+    "date": "2026-12-09",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.14244"
+  },
+  "arxiv:2612.16641": {
+    "date": "2026-12-10",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.16641"
+  },
+  "arxiv:2612.29660": {
+    "date": "2026-12-17",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.29660"
+  },
+  "arxiv:2612.29686": {
+    "date": "2026-12-17",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.29686"
+  },
+  "arxiv:2612.30338": {
+    "date": "2026-12-18",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.30338"
+  },
+  "arxiv:2507.15085": {
+    "date": "2025-07-20",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2507.15085"
+  },
+  "arxiv:2508.03241": {
+    "date": "2025-08-05",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2508.03241"
+  },
+  "arxiv:2604.25072": {
+    "date": "2026-04-27",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2604.25072"
+  },
+  "arxiv:2605.09030": {
+    "date": "2026-05-09",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2605.09030"
+  },
+  "arxiv:2605.17500": {
+    "date": "2026-05-17",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2605.17500"
+  },
+  "arxiv:2608.21784": {
+    "date": "2026-08-22",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2608.21784"
+  },
+  "arxiv:2611.36791": {
+    "date": "2026-11-27",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2611.36791"
+  },
+  "arxiv:2611.39906": {
+    "date": "2026-11-29",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2611.39906"
+  },
+  "arxiv:2612.03974": {
+    "date": "2026-12-02",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.03974"
+  },
+  "arxiv:2612.07254": {
+    "date": "2026-12-04",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.07254"
+  },
+  "arxiv:2612.07999": {
+    "date": "2026-08-04",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.07999"
+  },
+  "arxiv:2612.08249": {
+    "date": "2026-12-04",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.08249"
+  },
+  "arxiv:2612.11710": {
+    "date": "2026-12-07",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.11710"
+  },
+  "arxiv:2612.14328": {
+    "date": "2026-12-09",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.14328"
+  },
+  "arxiv:2612.14410": {
+    "date": "2026-12-09",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.14410"
+  },
+  "arxiv:2612.14821": {
+    "date": "2026-12-09",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.14821"
+  },
+  "arxiv:2612.16052": {
+    "date": "2026-12-10",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.16052"
+  },
+  "arxiv:2612.17461": {
+    "date": "2026-09-28",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.17461"
+  },
+  "arxiv:2612.21854": {
+    "date": "2026-12-14",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.21854"
+  },
+  "arxiv:2612.22723": {
+    "date": "2026-12-14",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.22723"
+  },
+  "arxiv:2612.23734": {
+    "date": "2026-12-15",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.23734"
+  },
+  "arxiv:2612.23933": {
+    "date": "2026-12-15",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.23933"
+  },
+  "arxiv:2612.28092": {
+    "date": "2026-12-17",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.28092"
+  },
+  "arxiv:2612.28798": {
+    "date": "2026-12-17",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.28798"
+  },
+  "arxiv:2612.31026": {
+    "date": "2026-12-18",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.31026"
+  },
+  "arxiv:2612.31287": {
+    "date": "2026-11-05",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.31287"
+  },
+  "arxiv:2612.10450": {
+    "date": "2026-12-07",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.10450"
+  },
+  "arxiv:2612.23853": {
+    "date": "2026-12-15",
+    "basis": "first-arxiv-submission",
+    "source": "https://arxiv.org/abs/2612.23853"
   }
 }

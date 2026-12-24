@@ -1,43 +1,43 @@
 {
-  "as_of": "2026-12-22",
-  "unique_papers": 1772,
-  "category_entries": 1791,
+  "as_of": "2026-12-25",
+  "unique_papers": 1841,
+  "category_entries": 1860,
   "cross_listed_entries": 19,
   "by_year": {
     "2022": 13,
     "2023": 146,
     "2024": 308,
-    "2025": 490,
-    "2026": 815
+    "2025": 496,
+    "2026": 878
   },
   "by_category": {
-    "Advanced Text-Conditioned Generation": 234,
-    "Analysis and Evaluation": 164,
+    "Advanced Text-Conditioned Generation": 241,
+    "Analysis and Evaluation": 178,
     "Attention-based Integration": 20,
-    "Brain-Guided Generation": 39,
-    "Continual Learning": 16,
-    "Distribution-Driven Generation": 41,
+    "Brain-Guided Generation": 41,
+    "Continual Learning": 17,
+    "Distribution-Driven Generation": 43,
     "Guidance Composition": 29,
-    "Image-Driven Generation": 150,
+    "Image-Driven Generation": 165,
     "In-Context Generation": 35,
     "Interaction-Driven Generation": 21,
     "Joint Training": 45,
-    "Person-Driven Generation": 122,
+    "Person-Driven Generation": 125,
     "Preference-Driven Generation": 14,
     "Sound-Guided Generation": 7,
-    "Spatial Control": 285,
-    "Style-Driven Generation": 133,
-    "Subject-Driven Generation": 214,
-    "Text Rendering": 75,
-    "Universal Condition-Guided Score Estimation": 42,
-    "Universal Conditional Score Prediction": 77,
+    "Spatial Control": 297,
+    "Style-Driven Generation": 137,
+    "Subject-Driven Generation": 217,
+    "Text Rendering": 76,
+    "Universal Condition-Guided Score Estimation": 45,
+    "Universal Conditional Score Prediction": 79,
     "Weight Fusion": 28
   },
   "date_basis": {
-    "first-arxiv-submission": 1654,
+    "first-arxiv-submission": 1723,
     "public-acceptance-record": 4,
     "publisher-publication-date": 1,
     "venue-year-without-arxiv": 113
   },
-  "readme_sha256": "ad2aa25e90ad873af7477e90276f2ce790148dce76b9079d8bfaa0750c7676ba"
+  "readme_sha256": "1194fb28b9dbc898eb0b8332cf12d3f74b2ce99becdbc3ab22872622dbd8e5a0"
 }

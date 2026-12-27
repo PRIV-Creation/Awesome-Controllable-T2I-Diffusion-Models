@@ -1,43 +1,43 @@
 {
-  "as_of": "2026-12-25",
-  "unique_papers": 1841,
-  "category_entries": 1860,
+  "as_of": "2026-12-28",
+  "unique_papers": 1857,
+  "category_entries": 1876,
   "cross_listed_entries": 19,
   "by_year": {
     "2022": 13,
     "2023": 146,
-    "2024": 308,
-    "2025": 496,
-    "2026": 878
+    "2024": 311,
+    "2025": 497,
+    "2026": 890
   },
   "by_category": {
-    "Advanced Text-Conditioned Generation": 241,
-    "Analysis and Evaluation": 178,
+    "Advanced Text-Conditioned Generation": 245,
+    "Analysis and Evaluation": 182,
     "Attention-based Integration": 20,
-    "Brain-Guided Generation": 41,
+    "Brain-Guided Generation": 44,
     "Continual Learning": 17,
-    "Distribution-Driven Generation": 43,
+    "Distribution-Driven Generation": 44,
     "Guidance Composition": 29,
-    "Image-Driven Generation": 165,
+    "Image-Driven Generation": 166,
     "In-Context Generation": 35,
     "Interaction-Driven Generation": 21,
     "Joint Training": 45,
-    "Person-Driven Generation": 125,
+    "Person-Driven Generation": 126,
     "Preference-Driven Generation": 14,
     "Sound-Guided Generation": 7,
     "Spatial Control": 297,
     "Style-Driven Generation": 137,
-    "Subject-Driven Generation": 217,
+    "Subject-Driven Generation": 218,
     "Text Rendering": 76,
-    "Universal Condition-Guided Score Estimation": 45,
+    "Universal Condition-Guided Score Estimation": 46,
     "Universal Conditional Score Prediction": 79,
     "Weight Fusion": 28
   },
   "date_basis": {
-    "first-arxiv-submission": 1723,
+    "first-arxiv-submission": 1739,
     "public-acceptance-record": 4,
     "publisher-publication-date": 1,
     "venue-year-without-arxiv": 113
   },
-  "readme_sha256": "1194fb28b9dbc898eb0b8332cf12d3f74b2ce99becdbc3ab22872622dbd8e5a0"
+  "readme_sha256": "fb1969c485f069f4d45448946bce687ef087e69269673eb8d975960ac8a822d2"
 }

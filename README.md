@@ -93,6 +93,14 @@ Suggest a paper or a metadata correction through an [issue](https://github.com/P
 <a id="subject-driven-generation"></a>
 
 #### 🍉Subject-Driven Generation
+**The Company You Keep: Modeling Product Context for Search Advertising Image Generation.**<br>
+*Wenhong Huang, Weizhen Wang, Wei Feng, Ke Cao, Shen Zhang, Lu Wang, Haohan Wang, Jiahao Fan, Yexing Xu, Ao Ma, Zheng Zhang, Jingjing Lv, Changping Peng, Fangjun Huang.*<br>
+AAAI 2027 (accepted). [[Paper](https://arxiv.org/abs/2612.44931)]
+
+**When Images Speak with Titles: Cooperative Diffusion and Autoregressive Models for Multimodal Advertisement Generation.**<br>
+*Wenhong Huang, Shen Zhang, Jiahao Fan, Weizhen Wang, Ke Cao, Haohan Wang, Yexing Xu, Wei Feng, Yuxin Qin, Ao Ma, Yuhao Luo, Jinyuan Zhao, Zheng Zhang, Jingjing Lv, Changping Peng, Fangjun Huang.*<br>
+AAAI 2027 (accepted). [[Paper](https://arxiv.org/abs/2612.44930)]
+
 **When Object Replacement Fails: Imaging-Aware Reference Editing for X-ray Security Images.**<br>
 *Naixin Zhang, Dongliang Chang, Yuqi Yang, Yueying Gao, Zhanyu Ma.*<br>
 arXiv 2026. [[Paper](https://arxiv.org/abs/2612.40782)]
@@ -971,6 +979,10 @@ ICLR 2023. [[Paper](https://arxiv.org/abs/2208.01618)]
 <a id="person-driven-generation"></a>
 
 #### 🍊Person-Driven Generation
+**FreeID: Calibrating Attention for Identity Preservation in Image-conditioned T2I Models.**<br>
+*Wongi Jeong, Seunggyu Lee, Suh Yoon Jeon, Kyungryeol Lee, Se Young Chun.*<br>
+ICLR 2027 (accepted). [[Paper](https://arxiv.org/abs/2612.43222)] [[Project](https://ignoww.github.io/FreeID_project/)]
+
 **Face2Doc: Identity-Preserving Conversion of Unconstrained Face Images into Document-Style Portraits.**<br>
 *Raul Ismayilov, Dzemila Sero, Luuk Spreeuwers.*<br>
 arXiv 2026. [[Paper](https://arxiv.org/abs/2612.32414)] [[Code](https://github.com/Raul2718/Face2Doc)]
@@ -1479,6 +1491,18 @@ arXiv 2023. [[Paper](https://arxiv.org/abs/2305.10431)]
 <a id="style-driven-generation"></a>
 
 #### 🍋Style-Driven Generation
+**When Local Matches Conflict: Rethinking Feature Reuse in Diffusion Style Transfer.**<br>
+*Zihan Li, Jiahao Kong, Zhihan Ren, Zhihao Zhao, Lijun He.*<br>
+arXiv 2026. [[Paper](https://arxiv.org/abs/2612.44455)] [[Code](https://github.com/zli147783/C-2Style)]
+
+**Chiaro: Decoupled Style Flow via Pre-RoPE Attention and Depth Routing for Fast Unified Stylization.**<br>
+*Xin Ma, Gengyun Jia, Tien-Tsin Wong, Cunjian Chen, Bing-Kun Bao.*<br>
+arXiv 2026. [[Paper](https://arxiv.org/abs/2612.42013)] [[Project](https://jiagengyun-cs.github.io/chiaro_project)]
+
+**StyleSlot: Temporal Slot Separation and Scheduled Anti-CFG Distillation for Style Transfer.**<br>
+*Enzo Vega, Rafael Carlos, Diego Espadero.*<br>
+arXiv 2026. [[Paper](https://arxiv.org/abs/2612.41771)]
+
 **UniColorEdit: Unified Image Color Editing with Task-Routed Experts and Color-Aware Policy Optimization.**<br>
 *Zhongyuan Zhang, Chenxi Xia, Zeyu Liu, Yifei Zhao, Yiwei Xie, Bahetiyaer Bare, Wansen Feng, Han Zhang, Yinsheng Li.*<br>
 arXiv 2026. [[Paper](https://arxiv.org/abs/2612.36704)] [[Project](https://unicoloredit.github.io/)]
@@ -2119,6 +2143,26 @@ arXiv 2023. [[Paper](https://arxiv.org/abs/2303.13495)]
 <a id="image-driven-generation"></a>
 
 #### 🍎Image-Driven Generation
+**GRAPE: Rethinking the Velocity Field and Integration for Inversion-Free Flow Editing.**<br>
+*Useok Choi, Sunyoung Jung, Seong Jae Hwang.*<br>
+ICLR 2027 (accepted). [[Paper](https://arxiv.org/abs/2612.46980)] [[Code](https://github.com/useok-choi/GRAPE)] [[Project](https://useok-choi.github.io/GRAPE/)]
+
+**One Step, Many Colors: Pixel Mean Flows for Diverse Image Colorization.**<br>
+*Adel Zakirov.*<br>
+arXiv 2026. [[Paper](https://arxiv.org/abs/2612.46793)] [[Code](https://github.com/AdelZakirov/ColorMF)]
+
+**DesignX: Coding and Generation for Recommendation-Based Visual Design.**<br>
+*Bin Xia, Jian Wang, Jiehui Huang, Wenhu Zhang, Chengyao Wang, Sitong Wu, Mingkang Zhu, Meng Chu, Zhao Wang, Yitong Wang, Changsheng Lu, Wenbo Li, Bei Yu, Jiaya Jia.*<br>
+arXiv 2026. [[Paper](https://arxiv.org/abs/2612.43775)] [[Project](https://zj-binxia.github.io/designx-project-page/)]
+
+**Blocking Background Drift at Its Source: Decoupling Drift from the Edit in Multi-Turn Flow Editing.**<br>
+*Haoyu Tang, Mingyu Gao, Xueyuan Zhu, Yang Liu.*<br>
+arXiv 2026. [[Paper](https://arxiv.org/abs/2612.43195)]
+
+**StableCtrl: Residual Optimal Control for One-Step Image Editing.**<br>
+*Yuhao Wang, Hongsong Wang.*<br>
+ICLR 2027 (accepted). [[Paper](https://arxiv.org/abs/2612.41722)]
+
 **Physics-Guided Parameter-Efficient Visible-to-Infrared Image Translation with Dual Inference Calibration.**<br>
 *Jingqi Hou, Yongjian Deng.*<br>
 arXiv 2026. [[Paper](https://arxiv.org/abs/2612.41124)]
@@ -2787,6 +2831,10 @@ arXiv 2022. [[Paper](https://arxiv.org/abs/2204.06125)]
 <a id="distribution-driven-generation"></a>
 
 #### 🍐Distribution-Driven Generation
+**Correct, but All the Same: Reward-Tuned Image Models Lose Variety They Don't Have to Lose.**<br>
+*Imad Eddine Marouf.*<br>
+arXiv 2026. [[Paper](https://arxiv.org/abs/2612.44956)] [[Code](https://github.com/IemProg/MOSAIC)] [[Project](https://iemprog.github.io/MOSAIC/)]
+
 **Mitigating Representational Bias in Text-to-Image Diffusion Models through Deterministic Taxonomy-Guided Reprompting.**<br>
 *Sergio Levy Nobre dos Santos, Hygor Piaget Monteiro Melo, Carlos Caminha.*<br>
 arXiv 2026. [[Paper](https://arxiv.org/abs/2612.25664)] [[Code](https://github.com/levsan13/TaxonomicReprompt)]
@@ -3031,6 +3079,26 @@ ICML 2025. [[Paper](https://proceedings.mlr.press/v267/nabati25a.html)]
 <a id="spatial-control"></a>
 
 ### 🍔Spatial Control
+**OGFlow: Observation-Guided Flow Matching for Fine-Grained Geometric Facial Editing.**<br>
+*Mayur Deshmukh, Shreyas Sachan, Sidharth Nair, Shafee Hassan, Noshaba Cheema, Mohit Mendiratta.*<br>
+arXiv 2026. [[Paper](https://arxiv.org/abs/2612.46507)] [[Project](https://qoves.com/research/og-flow)]
+
+**QRFusion: Low-Intrusion QR Code Embedding into Existing Visual Designs.**<br>
+*Bin Han, Jinming Chen, Songhua Liu.*<br>
+AAAI 2027 (accepted). [[Paper](https://arxiv.org/abs/2612.44491)] [[Code](https://github.com/hanbin92381/QRFusion)]
+
+**CannyDrag: Unified Point, Line, and Region Drag Editing via canny Guidance.**<br>
+*Sida Huang, Yilan Gao, Hongyuan Zhang, Xuelong Li.*<br>
+ICLR 2027 (accepted). [[Paper](https://arxiv.org/abs/2612.43825)]
+
+**LumiOmini: Spatially-Grounded Interactive Lighting Editing for Indoor Images.**<br>
+*Jiahao Niu, Xuankai Zhang.*<br>
+arXiv 2026. [[Paper](https://arxiv.org/abs/2612.43471)] [[Code](https://github.com/GrumpySloths/LumiOmini)] [[Project](https://grumpysloths.github.io/LumiOmini/)]
+
+**MeshPrior: Training-Time 3D Supervision for Photorealistic Generation.**<br>
+*David Yang, Luis Park, Amber Eikenberry, Travis Hammond, Kevin Villanueva, Steven Hogue.*<br>
+arXiv 2026. [[Paper](https://arxiv.org/abs/2612.41529)]
+
 **SynUrbanSAT: Controllable Satellite Data Synthesis for Urban Semantic 3D Reconstruction.**<br>
 *Jun Jiang, Yixuan Ma, Weizhou Zhang, Jiahui Liu, Chirui Chang, Fengyang Ye, Donglin Yang, Xiaojuan Qi, Xuguang Wang.*<br>
 arXiv 2026. [[Paper](https://arxiv.org/abs/2612.36188)]
@@ -3071,7 +3139,7 @@ arXiv 2026. [[Paper](https://arxiv.org/abs/2612.26631)] [[Project](https://fytin
 *Adam Nelson-Archer, Raunak Sarbajna, Christoph F. Eick.*<br>
 ISPRS Congress 2026. [[Paper](https://arxiv.org/abs/2612.24010)]
 
-**GeoShape: Remote Sensing Image Generation with Target Shape and Shadow Consistency.**<br>
+**ShadowScape: Joint Shape and Shadow Modeling for Layout-Guided Remote Sensing Image Generation.**<br>
 *Xiao Ling, Yuxin Zhu, Qinghong Sheng, Yihui Wang, Jun Li, Bo Wang, Xiang Liu.*<br>
 arXiv 2026. [[Paper](https://arxiv.org/abs/2612.21923)]
 
@@ -4225,6 +4293,22 @@ arXiv 2022. [[Paper](https://arxiv.org/abs/2211.01324)]
 <a id="advanced-text-conditioned-generation"></a>
 
 ### 🍿Advanced Text-Conditioned Generation
+**Frame-of-Reference Collapse: FoR-Aware Text-to-Image Generation via Frame-Decoupled Contrastive Caption Optimization.**<br>
+*Juncheng Zhou, Yizhuo Jia, Zexuan Yan, Yicheng Bao, Kunquan Li, Yuxiang Shen, Xueheng Li, Zhenkun Gao.*<br>
+arXiv 2026. [[Paper](https://arxiv.org/abs/2612.47005)]
+
+**Clarify Before You Edit: Resolving Ambiguity in Intent-Aligned Image Editing.**<br>
+*Anya Ji, Akshit Bhalla, Fabian Caba Heilbron, Alane Suhr, Zhihong Ding, Luis Figueroa.*<br>
+arXiv 2026. [[Paper](https://arxiv.org/abs/2612.46362)]
+
+**Beyond Erasure: Editing Text-to-Image Diffusion Models to Generate a Concept with a Chosen Attribute.**<br>
+*Zvika Guttman, Shimon Malnick, Ohad Fried.*<br>
+arXiv 2026. [[Paper](https://arxiv.org/abs/2612.42901)] [[Project](https://zvigut.github.io/batcon/)]
+
+**Guidance Does Not Extrapolate: Resolution-Equivariant Guidance for Diffusion Transformers.**<br>
+*Pourya Moghadam.*<br>
+arXiv 2026. [[Paper](https://arxiv.org/abs/2612.42348)] [[Code](https://github.com/Pourya-Moghadam/resolution-equivariant-guidance)]
+
 **Efficient Filtering and Selection of Text-to-Image Diffusion Outputs with Conformal Guarantees.**<br>
 *Yahav Cohen, Tom Tirer.*<br>
 arXiv 2026. [[Paper](https://arxiv.org/abs/2612.41004)]
@@ -4661,6 +4745,10 @@ NeurIPS 2026 (accepted). [[Paper](https://arxiv.org/abs/2605.20079)]
 *Yunzhe Zhang, Hongfu Liu, Pengyu Hong.*<br>
 NeurIPS 2026 (accepted). [[Paper](https://neurips.cc/virtual/2026/poster/152409)] [[arXiv](https://arxiv.org/abs/2605.19532)]
 
+**Semantic Generative Tuning for Unified Multimodal Models.**<br>
+*Songsong Yu, Yuxin Chen, Ying Shan, Yanwei Li.*<br>
+arXiv 2026. [[Paper](https://arxiv.org/abs/2605.18714)] [[Project](https://song2yu.github.io/SGT/)]
+
 **Latent Action Control for Reasoning-Guided Unified Image Generation.**<br>
 *Fuxiang Zhai, Sixiang Chen, Yingjin Li, Shuaibo Li, Jianyu Lai, Tengjun Huang, Lei Zhu.*<br>
 arXiv 2026. [[Paper](https://arxiv.org/abs/2605.16961)]
@@ -4768,6 +4856,10 @@ ICLR 2026. [[Paper](https://proceedings.iclr.cc/paper_files/paper/2026/hash/f13d
 **Prompt Reinjection: Alleviating Prompt Forgetting in Multimodal Diffusion Transformers.**<br>
 *Yuxuan Yao, Yuxuan Chen, Hui Li, Kaihui Cheng, Qipeng Guo, Yuwei Sun, Zilong Dong, Jingdong Wang, Siyu Zhu.*<br>
 ICML 2026. [[Paper](https://proceedings.mlr.press/v306/yao26b.html)] [[arXiv](https://arxiv.org/abs/2602.06886)]
+
+**UniReason 1.0: A Unified Reasoning Framework for World Knowledge Aligned Image Generation and Editing.**<br>
+*Dianyi Wang, Chaofan Ma, Feng Han, Size Wu, Wei Song, Yibin Wang, Zhixiong Zhang, Tianhang Wang, Siyuan Wang, Zhongyu Wei, Jiaqi Wang.*<br>
+arXiv 2026. [[Paper](https://arxiv.org/abs/2602.02437)] [[Code](https://github.com/AlenjandroWang/UniReason)]
 
 **DeCorStory: Gram-Schmidt Prompt Embedding Decorrelation for Consistent Storytelling.**<br>
 *Ayushman Sarkar, Zhenyu Yu, Mohd Yamani Idna Idris.*<br>
@@ -5877,6 +5969,10 @@ ACL 2022. [[Paper](https://arxiv.org/abs/2212.10562)]
 <a id="joint-training"></a>
 
 ### 🌒Joint Training
+**SlotFree: Permutation-Invariant and Compositional Routing for Multi-Reference Image Customization.**<br>
+*Diego Espadero, Enzo Vega, Rafael Carlos.*<br>
+arXiv 2026. [[Paper](https://arxiv.org/abs/2612.42548)]
+
 **MAGPIE: Agentic Multi-Reference Image Generation via Executable Scene Construction.**<br>
 *Yifan Dai, Daili Hua, Bohan Zeng, Yuran Wang, Jialing Liu, Bozhou Li, Chengzhuo Tong, Yang Shi, Kai Zeng, Liu Yang, Xinyu Liu, Shujie Li, Yiyan Ji, Bingyin Mei, Yushuo Guan, Yuanxing Zhang, Fangcheng Fu, Wentao Zhang.*<br>
 arXiv 2026. [[Paper](https://arxiv.org/abs/2611.32462)]
@@ -6250,6 +6346,10 @@ CVPR 2023. [[Paper](https://arxiv.org/abs/2212.04488)]
 <a id="attention-based-integration"></a>
 
 ### 🌖Attention-based Integration
+**PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models.**<br>
+*Yawen Luo, Nanxuan Zhao, Ziwen Chen, Difan Liu, Haitian Zheng, Krishna Kumar Singh, Yiran Xu, Tianfan Xue.*<br>
+arXiv 2026. [[Paper](https://arxiv.org/abs/2612.47191)] [[Project](https://luo0207.github.io/PreciseGen/)]
+
 **One Adapter per Token: Plug-and-Play Multi-Concept LoRA Composition on Multimodal Diffusion Transformers.**<br>
 *Yerin Yoon, Ho Bae.*<br>
 AAAI 2027 (accepted). [[Paper](https://arxiv.org/abs/2612.21383)]
@@ -6571,7 +6671,7 @@ arXiv 2026. [[Paper](https://arxiv.org/abs/2605.10730)]
 
 **Uni-Synergy: Bridging Understanding and Generation for Personalized Reasoning.**<br>
 *Zijun Shen, Ruichuan An, Sihan Yang, Ziyu Guo, Hao Liang, Ming Lu, Renrui Zhang, Wentao Zhang.*<br>
-NeurIPS 2026 (accepted). [[Paper](https://neurips.cc/virtual/2026/poster/152486)] [[arXiv](https://arxiv.org/abs/2605.10445)]
+NeurIPS 2026 (accepted). [[Paper](https://neurips.cc/virtual/2026/poster/152486)] [[arXiv](https://arxiv.org/abs/2605.10445)] [[Code](https://github.com/arctanxarc/UniCTokens)]
 
 **JoyAI-Image: Awaking Spatial Intelligence in Unified Multimodal Understanding and Generation.**<br>
 *Lin Song, Wenbo Li, Guoqing Ma, Wei Tang, Bo Wang, Yuan Zhang, Yijun Yang, Yicheng Xiao, Jianhui Liu, Yanbing Zhang, Guohui Zhang, Wenhu Zhang, Hang Xu, Nan Jiang, Xin Han, Haoze Sun, Maoquan Zhang, Haoyang Huang, Nan Duan.*<br>
@@ -6777,6 +6877,10 @@ arXiv 2023. [[Paper](https://arxiv.org/abs/2305.15194)]
 <a id="universal-condition-guided-score-estimation"></a>
 
 ### 🌧Universal Condition-Guided Score Estimation
+**Reward Contrastive Guidance for Test-Time Alignment of Diffusion Models.**<br>
+*Daniel Wesego, Nahom Birhan, Dereje Shenkut.*<br>
+arXiv 2026. [[Paper](https://arxiv.org/abs/2612.42610)]
+
 **Diffusion Waltz: MCMC Posterior Sampling with Diffusion Priors in Three Steps.**<br>
 *So Takao, Gregory David Bellchambers, Daniel Owen-Lloyd, Luke Ye, Sanmitra Ghosh, Michalis Michaelides.*<br>
 arXiv 2026. [[Paper](https://arxiv.org/abs/2612.40150)]
@@ -6909,6 +7013,10 @@ arXiv 2026. [[Paper](https://arxiv.org/abs/2603.14504)]
 *Darshan Gadginmath, Ahmed Allibhoy, Fabio Pasqualetti.*<br>
 arXiv 2026. [[Paper](https://arxiv.org/abs/2602.21429)]
 
+**Outlier-robust Diffusion Posterior Sampling for Bayesian Inverse Problems.**<br>
+*Yiming Yang, Xiaoyuan Cheng, Yi He, Kaiyu Li, Wenxuan Yuan, Zhuo Sun.*<br>
+arXiv 2026. [[Paper](https://arxiv.org/abs/2602.02045)]
+
 **Multilevel and Sequential Monte Carlo for Training-Free Diffusion Guidance.**<br>
 *Aidan Gleich, Scott C Schmidler.*<br>
 NeurIPS 2026 (accepted). [[Paper](https://neurips.cc/virtual/2026/poster/152830)] [[arXiv](https://arxiv.org/abs/2601.21104)]
@@ -6969,6 +7077,46 @@ CVPRW 2023. [[Paper](https://arxiv.org/abs/2302.07121)]
 
 
 
+
+**Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching.**<br>
+*Khoi Tran, Minh-Khang Tran, Minh-Hieu Duong.*<br>
+arXiv 2026. [[Paper](https://arxiv.org/abs/2612.47173)] [[Code](https://github.com/KhoiTrant68/cfm-collapse)]
+
+**Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference.**<br>
+*Tianyi Xiong, Chenxi Liu, Chunyuan Deng, Jinfa Huang, Kaiyu Zhang, Xiaofang Wang, Ramani Duraiswami, Xiaoyu Sun, Shuyan Dong.*<br>
+arXiv 2026. [[Paper](https://arxiv.org/abs/2612.45136)]
+
+**SynthGD: Leveraging Image Generation for Synthetic Graphic Design Data.**<br>
+*Julian Jorge Andrade Guerreiro, Hideki Nakayama.*<br>
+WACV 2027 (accepted). [[Paper](https://wacv.thecvf.com/virtual/2027/oral/4492)] [[arXiv](https://arxiv.org/abs/2612.44269)] [[Project](https://julianguerreiro.github.io/synthgd)]
+
+**Better Positions or Different Values? Rethinking Confidence Ranking in Guided Masked Image Generation.**<br>
+*Xiaosheng He, Feng-Lin Liu, Lin Gao, Yu-Kun Lai, Huangying Zhan, Shin-Fang Chng, Yi Xu, Guosheng Lin.*<br>
+arXiv 2026. [[Paper](https://arxiv.org/abs/2612.43768)]
+
+**EMBER: Benchmarking EEG-to-Multimodal Retrieval and Reconstruction.**<br>
+*Yingfan Wu, Zijie Yuan, Zhihong Jiang, Jiaxin Qi, Fuli Feng, Xinting Hu.*<br>
+arXiv 2026. [[Paper](https://arxiv.org/abs/2612.43585)] [[Code](https://github.com/nimingwu/EMBER)]
+
+**PolarityVQA: A Diagnostic Benchmark and Reliability-Aware Protocol for Multi-Object Attribute Binding in Text-to-Image Evaluation.**<br>
+*Jihyun Yu, Mingyeong Song, Jaeyi Sung, Soomin Kim, Wonho Bae, Mingyu Kim, Junhyug Noh.*<br>
+WACV 2027 (accepted). [[Paper](https://wacv.thecvf.com/virtual/2027/poster/2065)] [[arXiv](https://arxiv.org/abs/2612.43493)]
+
+**Relative-Margin Reward for Candidate-set Ranking in Text-to-Image Generation.**<br>
+*Jianqun Zhou, Zhehan You, Zhenhao Wang, Jinhui Zhao, Wei Deng, Xian Hu, Daiguo Zhou, Yu Wu.*<br>
+ICLR 2027 (accepted). [[Paper](https://arxiv.org/abs/2612.43233)]
+
+**Can Image Generators Learn Visual Text Reasoning?**<br>
+*Suhao Yu, Yong-Hyun Park, Joon Hyeok Kim, Jiatao Gu.*<br>
+arXiv 2026. [[Paper](https://arxiv.org/abs/2612.43207)]
+
+**RFlash: Fast and Effective Visual Rewards via Parallel Question Answering.**<br>
+*Fukang Li, Kaibo Wang, Yihong Luo, Yang Xiang.*<br>
+arXiv 2026. [[Paper](https://arxiv.org/abs/2612.43191)]
+
+**An Autonomous Discovery Agent for Detecting Text-to-Image Entity Hallucination in Weight Space.**<br>
+*Zixuan Qin, Leilei Gan, Sheng Guo, Fei Wu.*<br>
+arXiv 2026. [[Paper](https://arxiv.org/abs/2612.43164)]
 
 **Dormant Traits: Distilled Image Generators Silently Inherit Their Teachers' Hidden Behaviour.**<br>
 *Yixuan Luo, Tiancheng Zheng, Yanjing Li.*<br>
@@ -7386,6 +7534,10 @@ NeurIPS 2026 (accepted). [[Paper](https://arxiv.org/abs/2608.12088)]
 *Zheyuan Gu, Ruihang Li, Yong Huang, Yiqian Zhang, Xiangzhao Hao, Jiaxin Niu, Jiahao Hu, Zhenyu Zhang.*<br>
 arXiv 2026. [[Paper](https://arxiv.org/abs/2608.03357)]
 
+**Text Template Tokens Are Implicit Semantic Registers in Diffusion Transformers.**<br>
+*Maohua Li, Qirui Li, Yanke Zhou, Yiduo Li, Zhaosheng Chi, Chao Xu, Cuifeng Shen, Yixuan Xu, Hanlin Tang, Kan Liu, Tao Lan, Lin Qu, Shao-Qun Zhang.*<br>
+AAAI 2027 (accepted). [[Paper](https://arxiv.org/abs/2607.19139)] [[Code](https://github.com/Met4physics/DiT-Interpretability)]
+
 **ChartSync: A Benchmark for Visuo-Logical Cascading Chart Editing.**<br>
 *Jiakang Yu, Yixuan Chai, Tianci Wang, Rihui Jin, Guangkai Xu, Hongtao Deng, Xun Zhu, Wang Gao, Xinrun Guo, Haipang Wu.*<br>
 arXiv 2026. [[Paper](https://arxiv.org/abs/2607.10301)] [[Code](https://github.com/kaka-yjk/ChartSyncCodebase)]
@@ -7442,6 +7594,10 @@ NeurIPS 2026 (accepted). [[Paper](https://arxiv.org/abs/2606.06113)]
 *Chris Ge, Rohit Gandikota, Antonio Torralba, Tamar Rott Shaham.*<br>
 arXiv 2026. [[Paper](https://arxiv.org/abs/2605.24624)]
 
+**VINS-120K: Ultra High-Resolution Image Editing with A Large-Scale Dataset.**<br>
+*Zhizhou Chen, Shanyan Guan, Zhanxin Gao, En Ci, Yanhao Ge, Wei Li, Zhenyu Zhang, Jian Yang, Ying Tai.*<br>
+arXiv 2026. [[Paper](https://arxiv.org/abs/2605.23518)]
+
 **MaSC: A Masked Similarity Metric for Evaluating Concept-Driven Generation.**<br>
 *Patryk Bartkowiak, Lennart Petersen, Bartosz Kotrys, Dominik L Michels, Soeren Pirk, Wojtek Palubicki.*<br>
 NeurIPS Evaluations and Datasets Track 2026 (accepted). [[Paper](https://neurips.cc/virtual/2026/poster/138992)] [[arXiv](https://arxiv.org/abs/2605.22469)]
@@ -7497,6 +7653,10 @@ ECCV 2026. [[Paper](https://eccv.ecva.net/virtual/2026/poster/5789)] [[arXiv](ht
 **DesignSense: A Human Preference Dataset and Reward Modeling Framework for Graphic Layout Generation.**<br>
 *Varun Gopal, Rishabh Jain, Aradhya Mathur, Nikitha SR, Sohan Patnaik, Sudhir Yarram, Mayur Hemani, Balaji Krishnamurthy, Mausoom Sarkar.*<br>
 arXiv 2026. [[Paper](https://arxiv.org/abs/2602.23438)]
+
+**Guidance Matters: Rethinking the Evaluation Pitfall for Text-to-Image Generation.**<br>
+*Dian Xie, Shitong Shao, Lichen Bai, Zikai Zhou, Bojun Cheng, Shuo Yang, Jun Wu, Zeke Xie.*<br>
+arXiv 2026. [[Paper](https://arxiv.org/abs/2602.22570)]
 
 **A Hidden Semantic Bottleneck in Conditional Embeddings of Diffusion Transformers.**<br>
 *Trung X. Pham, Kang Zhang, Ji Woo Hong, Chang Yoo.*<br>
